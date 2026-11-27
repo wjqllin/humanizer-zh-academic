@@ -22,18 +22,11 @@
 |------|---------|-------------|
 | AIGC 检测率 | >50% | **11%** |
 
-### 两个版本
+### 版本说明
 
-本仓库提供两个版本的 Skill，适应不同使用场景：
+本仓（`wjqllin` 的 fork）只保留**完整版**：`SKILL.md` 即完整版，约 554 行，每个模式带完整的改写示例和详细规律说明，适合需要精准改写的场景。
 
-| 版本 | 文件 | 行数 | 特点 |
-|------|------|------|------|
-| **精简版** | `SKILL.md` | ~414 行 | ⚡ **运行效率更高**，占用更少 context window，模式说明更精炼，适合日常快速使用 |
-| **完整版** | `SKILL_full.md` | ~554 行 | 🎯 **修改效果可能更好**，每个模式保留了完整的改写示例和详细规律说明，适合需要更精准改写的场景 |
-
-**如何选择：**
-- 如果你的文本较短（≤2000字）或需要快速处理多篇文章 → 使用 **精简版** `SKILL.md`
-- 如果你的文本较长或需要尽可能高质量的改写效果 → 使用 **完整版** `SKILL_full.md`
+上游 [redbaronyyyyy-eng/humanizer-zh-academic](https://github.com/redbaronyyyyy-eng/humanizer-zh-academic) 提供两份文件：约 414 行的精简版 `SKILL.md` 与约 554 行的完整版 `SKILL_full.md`。精简版占用更少 context window，适合短文本快速处理；需要时从上游取。本仓已把完整版内联为 `SKILL.md`，不再保留 `SKILL_full.md`。
 
 ### 核心特性
 
@@ -50,15 +43,15 @@
 
 ```bash
 # 全局安装
-git clone https://github.com/redbaronyyyyy-eng/humanizer-zh-academic.git \
+git clone https://github.com/wjqllin/humanizer-zh-academic.git \
   ~/.gemini/antigravity/skills/humanizer-zh-academic
 
 # 或项目级安装
-git clone https://github.com/redbaronyyyyy-eng/humanizer-zh-academic.git \
+git clone https://github.com/wjqllin/humanizer-zh-academic.git \
   .gemini/skills/humanizer-zh-academic
 ```
 
-> **提示：** 默认使用精简版 `SKILL.md`。如需使用完整版，将 `SKILL_full.md` 重命名为 `SKILL.md` 即可。
+> **提示：** 本仓的 `SKILL.md` 已是完整版，克隆后直接可用，不需要改名或另找文件。
 
 ### 使用方法
 
@@ -99,18 +92,11 @@ Based on real paper rewriting experiments:
 |--------|----------|-------------------|
 | AIGC Detection Rate | >50% | **11%** |
 
-### Two Versions
+### Version Note
 
-This repository provides two versions of the Skill for different use cases:
+This repository (a fork under `wjqllin`) keeps only the **full** version: `SKILL.md` *is* the full version, ~554 lines, with complete rewriting examples and detailed rules for every pattern, suited to precision editing.
 
-| Version | File | Lines | Characteristics |
-|---------|------|-------|-----------------|
-| **Compact** | `SKILL.md` | ~414 | ⚡ **Higher efficiency** — uses less context window, concise pattern descriptions, ideal for quick daily use |
-| **Full** | `SKILL_full.md` | ~554 | 🎯 **Potentially better results** — complete rewriting examples and detailed rules for each pattern, ideal for precision editing |
-
-**How to choose:**
-- Short texts (≤2000 chars) or batch processing → Use **Compact** `SKILL.md`
-- Long texts or maximum quality needed → Use **Full** `SKILL_full.md`
+The upstream [redbaronyyyyy-eng/humanizer-zh-academic](https://github.com/redbaronyyyyy-eng/humanizer-zh-academic) ships two files: a compact `SKILL.md` (~414 lines) and the full `SKILL_full.md` (~554 lines). The compact one uses less context window and suits short texts; take it from upstream if you need it. Here the full version has been inlined as `SKILL.md`, and `SKILL_full.md` is gone.
 
 ### Key Features
 
@@ -127,15 +113,15 @@ Clone this repository to your Claude Code Skills directory:
 
 ```bash
 # Global installation
-git clone https://github.com/redbaronyyyyy-eng/humanizer-zh-academic.git \
+git clone https://github.com/wjqllin/humanizer-zh-academic.git \
   ~/.gemini/antigravity/skills/humanizer-zh-academic
 
 # Or project-level installation
-git clone https://github.com/redbaronyyyyy-eng/humanizer-zh-academic.git \
+git clone https://github.com/wjqllin/humanizer-zh-academic.git \
   .gemini/skills/humanizer-zh-academic
 ```
 
-> **Tip:** The compact `SKILL.md` is used by default. To use the full version, rename `SKILL_full.md` to `SKILL.md`.
+> **Tip:** The `SKILL.md` in this repo is already the full version — clone and use it as is, no renaming or extra file needed.
 
 ---
 
